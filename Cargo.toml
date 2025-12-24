@@ -1,0 +1,18 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+specs = "0.14"
+specs-derive = "0.4"
+rand = "0.6"
+
+[dependencies.sdl2]
+version = "0.38.0"
+default-features = false
+features = ["image", "ttf"]
+
+[env]
+LIBRARY_PATH = "/opt/homebrew/lib"
+C_INCLUDE_PATH = "/opt/homebrew/include"
